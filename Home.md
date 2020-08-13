@@ -6,10 +6,10 @@
 
   <h3 align="center">Canvasbird Organization</h3>
 
-  <p align="center">
-    Welcome to canvasboard🚀
-  </p>
+  <h2 align="center">
+    Welcome to Canvasboard🚀
+  </h2>
 </p>
 
-## About canvasboard
+## About Canvasboard
 Online teaching has become the new norm for most of the Institutes/Schools/Colleges amidst the pandemic. We are making an interactive Webboard and a learning management platform to provide flexibility in terms of teaching and learning experience. Canvasboard is a Learning Management tool❤️ build using Web technologies. Our main goal is to create a standalone web application that simplifies the prepping,in-class teaching, and learning experience for its users (Teachers, Students).
