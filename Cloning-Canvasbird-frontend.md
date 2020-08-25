@@ -24,7 +24,7 @@ npm -v
 
 - [ ] **Angular CLI**
 
-Make sure angular CLI is installed globally.<a href="https://cli.angular.io/">See here<a/>
+Make sure angular CLI is installed globally.<a href="https://cli.angular.io/"> See here<a/>
 
 Type the following command to install Angular CLI
 ```bash
