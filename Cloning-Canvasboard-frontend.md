@@ -1,4 +1,4 @@
-## Cloning Canvasbird frontend
+## Cloning Canvasboard frontend
 
 Prerequisites checklist:
 
@@ -38,12 +38,12 @@ ng –version
 ### Cloning the repository
 Step 1: Clone the repository at your desired workplace directory
 ```bash
-git pull https://github.com/Canvasbird/canvasbird.git
+git pull https://github.com/Canvasbird/canvasboard.git
 ```
 
-Step 2: Change the directory to canvasbird
+Step 2: Change the directory to canvasboard
 ```bash
-cd canvasbird
+cd canvasboard
 ```
 
 Step 3: Install all the required modules and dependencies. ( Make sure you are in the root directory )
