@@ -1,11 +1,8 @@
 <br />
 <p align="center">
   <a href="https://github.com/Canvasbird/canvasboard">
-    <img src="https://github.com/Canvasbird/canvasboard/blob/master/src/assets/home/logo_bw.png" alt="Logo" width="80" height="80">
+    <img src="https://github.com/Canvasbird/canvasbird-wiki/blob/master/images/footer.png?raw=true" alt="Logo">
   </a>
-
-  <h3 align="center">Canvasbird Organization🚀</h3>
-
 </p>
 
 ## About Canvasboard
