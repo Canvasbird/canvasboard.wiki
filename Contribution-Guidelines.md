@@ -4,7 +4,7 @@ If you want to start contributing to our awesome Canvasboard project, please go 
 
 1. The [Code of conduct](https://github.com/Canvasbird/canvasbird-wiki/wiki/Code-of-Conduct)
 
-2. The Contribution guideline of our organisation.
+2. The [Contribution guideline](https://github.com/Canvasbird/canvasbird-wiki/wiki/Contribution-Guidelines) of our organisation.
 
 After going through all this, please follow the steps mentioned below:
 
