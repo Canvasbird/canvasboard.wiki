@@ -34,10 +34,3 @@ Canvasboard can be scaled up to onboard multiple plugins in one place that can b
 **Goal ✔️**
 
 To build a standalone web application and chrome extension that improves and enhances user experience.
-
-
-<p align="center">
-  <a href="https://github.com/Canvasbird/canvasboard">
-    <img src="https://github.com/Canvasbird/canvasbird-wiki/blob/master/images/footer.png?raw=true" alt="Logo">
-  </a>
-</p>
