@@ -1,10 +1,10 @@
 ## Hola Developers!!🤩
 
-If you want to start contributing to our awesome Canvasboard project, please go throughthe following before jumping into the contribution:
+If you want to start contributing to our awesome Canvasboard project, please go through the following before jumping into the contribution:
 
 1. The [Code of conduct](https://github.com/Canvasbird/canvasbird-wiki/wiki/Code-of-Conduct)
 
-2. The [Contribution guideline](https://github.com/Canvasbird/canvasbird-wiki/wiki/Contribution-Guidelines) of our organisation.
+2. The [Contribution guideline](https://github.com/Canvasbird/canvasbird-wiki/wiki/Contribution-Guidelines) of our organization.
 
 After going through all this, please follow the steps mentioned below:
 
@@ -36,7 +36,7 @@ Yayy!🌼 Your application is served locally in localhost:4200🚀
 
 ### Work on an issue 👨‍💻👩‍💻
 
-After you set up the Canvaboard set up on your local, you can choose any of the issues from 
+After you set up the Canvasboard set up on your local, you can choose any of the issues from 
 [Issue tracker](https://github.com/Canvasbird/canvasboard/issues) of the repo to work on.
 
 For working on an issue:
@@ -73,6 +73,6 @@ After you are done with all the changes and have tested it, follow these steps f
 4. push the branch to your forked repository using:
     `git push origin <your_branch_name>`
 
-4. Go to your github forked repository and make the PR using the pushed branch. Also make sure you don't have any merge conflicts while opening a PR.
+4. Go to your GitHub forked repository and make the PR using the pushed branch. Also make sure you don't have any merge conflicts while opening a PR.
 
 Hurray!!🎉 You have created your first PR to the Canvasboard 🚀
