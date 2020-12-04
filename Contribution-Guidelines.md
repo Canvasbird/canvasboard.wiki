@@ -16,7 +16,7 @@ For setting up the canvasboard project on your local:
 1. Fork the repo by clicking on the `fork` icon.
 
 2. Clone the repo using the command
-  `git clone https://github.com/<you_repo_name>/canvasboard.git`
+  `git clone https://github.com/<your_name_here>/canvasboard.git`
 
 3. Open the cloned folder via any editor.
 
