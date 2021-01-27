@@ -8,8 +8,8 @@
 
 ## Getting the code and configuring your environment 🖥️
 
- * Please refer to the The [Contribution guideline](https://github.com/Canvasbird/canvasbird-wiki/wiki/Contribution-Guidelines) of our organization and setup the environment.
- * We will be focusing on `src/app/plugins` folder and `src/app/components/new-board` folder.
+ * Please refer to the [guide](https://github.com/Canvasbird/canvasboard/wiki/Cloning-Canvasboard-frontend) provided for setting up the environment.
+ * For creating a plugin to Canvasboard, We will be focusing on majorly `src/app/plugins` folder and `src/app/components/new-board` folder.
  * Create a new branch `git switch -c add-plugin-<name_of_plugin>`
 
 ## Template :clipboard:
